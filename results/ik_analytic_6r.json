@@ -1,0 +1,12 @@
+{
+ "algorithm": "ik_analytic_6r",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "poses with the original joints among the solutions",
+ "value": 1.0,
+ "reference": 0.9,
+ "better": "higher",
+ "passed": true,
+ "notes": "500 random poses, 7.1 solutions on average, largest pose error 3e-13; reference: success rate of numerical IK from one start",
+ "runtime_s": 0.61
+}

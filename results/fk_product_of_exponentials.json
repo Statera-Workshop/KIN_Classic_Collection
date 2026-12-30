@@ -1,0 +1,12 @@
+{
+ "algorithm": "fk_product_of_exponentials",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "largest difference to an independent calculation",
+ "value": 7.355227538141662e-16,
+ "reference": 0.004347591442940947,
+ "better": "lower",
+ "passed": true,
+ "notes": "500 random joint sets; reference: position error (m) of the same arm with 1 mm link errors",
+ "runtime_s": 0.15
+}

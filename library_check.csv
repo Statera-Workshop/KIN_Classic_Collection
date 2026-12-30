@@ -1,0 +1,9 @@
+algorithm,package,version,quantity,largest_difference,tolerance,result
+fk_denavit_hartenberg,pin,4.1.0,flange pose,2.50e-16,1e-10,agree
+fk_product_of_exponentials,pin,4.1.0,flange pose,9.99e-16,1e-10,agree
+geometric_jacobian,pin,4.1.0,6 x 6 Jacobian,2.50e-16,1e-10,agree
+ik_analytic_6r,pin,4.1.0,pose of all solutions,1.31e-13,1e-05,agree
+ik_damped_least_squares,pin,4.1.0,pose of the solution,5.95e-07,1e-05,agree
+rnea,pin,4.1.0,joint torque (N m),2.84e-14,1e-09,agree
+crba,pin,4.1.0,mass matrix (kg m^2),2.22e-15,1e-10,agree
+aba,pin,4.1.0,joint acceleration (rad/s^2),1.46e-11,1e-07,agree

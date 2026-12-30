@@ -1,0 +1,12 @@
+{
+ "algorithm": "ik_damped_least_squares",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "poses solved",
+ "value": 1.0,
+ "reference": 0.88,
+ "better": "higher",
+ "passed": true,
+ "notes": "100 random poses and starts, up to 10 starts (0.93 with one start); reference: one start of undamped Newton steps",
+ "runtime_s": 1.43
+}

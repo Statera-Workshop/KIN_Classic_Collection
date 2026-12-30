@@ -1,0 +1,12 @@
+{
+ "algorithm": "rnea",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "mean power error (W)",
+ "value": 1.2061821581134536e-05,
+ "reference": 6.527472928607389,
+ "better": "lower",
+ "passed": true,
+ "notes": "50 random states, power balance against link energies; reference: gravity torques only",
+ "runtime_s": 0.05
+}

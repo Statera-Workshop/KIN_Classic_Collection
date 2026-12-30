@@ -1,0 +1,12 @@
+{
+ "algorithm": "geometric_jacobian",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "mean twist error (m/s, rad/s)",
+ "value": 2.1272985203036284e-10,
+ "reference": 0.2526579052046651,
+ "better": "lower",
+ "passed": true,
+ "notes": "300 random states against finite differences; reference: Jacobian of a pose 5 degrees away",
+ "runtime_s": 0.1
+}

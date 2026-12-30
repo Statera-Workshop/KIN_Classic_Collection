@@ -1,0 +1,12 @@
+{
+ "algorithm": "crba",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "largest entry error (kg m^2)",
+ "value": 4.440892098500626e-16,
+ "reference": 0.5958184632875679,
+ "better": "lower",
+ "passed": true,
+ "notes": "100 random poses against unit accelerations in RNEA, always positive definite; reference: diagonal matrix",
+ "runtime_s": 0.1
+}

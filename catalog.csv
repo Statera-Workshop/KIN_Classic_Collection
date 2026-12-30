@@ -1,0 +1,9 @@
+algorithm,name,type,family,function,sw_nodes,origin,metric,better,value,reference,verdict,seeds_passed,runtime_s,source
+aba,Forward dynamics (ABA),computational_primitive,rigid-body dynamics,prediction.world_dynamics,E13 E14,new,largest acceleration error (rad/s^2),lower,6.406e-14,19.97,pass,5/5,0.84,algorithms/aba.py
+crba,Mass matrix (CRBA),computational_primitive,rigid-body dynamics,control.actuator_control,E13 E14,new,largest entry error (kg m^2),lower,4.441e-16,0.5958,pass,5/5,0.1,algorithms/crba.py
+fk_denavit_hartenberg,Forward kinematics (DH),mathematical_model,forward kinematics,state_spatial.state_estimation,E05 E11 E13,new,largest difference to an independent calculation,lower,6.661e-16,0.004348,pass,5/5,0.07,algorithms/fk_denavit_hartenberg.py
+fk_product_of_exponentials,Forward kinematics (PoE),mathematical_model,forward kinematics,state_spatial.state_estimation,E05 E11 E13,new,largest difference to an independent calculation,lower,7.355e-16,0.004348,pass,5/5,0.15,algorithms/fk_product_of_exponentials.py
+geometric_jacobian,Geometric Jacobian,computational_primitive,forward kinematics,state_spatial.state_estimation,E11 E13,new,"mean twist error (m/s, rad/s)",lower,2.127e-10,0.2527,pass,5/5,0.1,algorithms/geometric_jacobian.py
+ik_analytic_6r,"Analytic IK (6R, parallel axes)",algorithm,inverse kinematics,planning.path_motion_planning,E11 E13,new,poses with the original joints among the solutions,higher,1,0.9,pass,5/5,0.61,algorithms/ik_analytic_6r.py
+ik_damped_least_squares,Damped least-squares IK,algorithm,inverse kinematics,planning.path_motion_planning,E11 E13,new,poses solved,higher,1,0.88,pass,5/5,1.43,algorithms/ik_damped_least_squares.py
+rnea,Inverse dynamics (RNEA),computational_primitive,rigid-body dynamics,control.actuator_control,E13 E14,new,mean power error (W),lower,1.206e-05,6.527,pass,5/5,0.05,algorithms/rnea.py

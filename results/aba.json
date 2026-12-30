@@ -1,0 +1,12 @@
+{
+ "algorithm": "aba",
+ "seed": 777,
+ "seeds_passed": "5/5",
+ "metric": "largest acceleration error (rad/s^2)",
+ "value": 6.405986852087153e-14,
+ "reference": 19.968726170638444,
+ "better": "lower",
+ "passed": true,
+ "notes": "100 random states against RNEA; energy drift of a 1 s free swing 2e-07 of the kinetic energy; reference: decoupled joints",
+ "runtime_s": 0.84
+}
